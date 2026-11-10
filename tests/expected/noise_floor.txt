@@ -1,0 +1,6 @@
+one reading: +/- 0.21 mm (2 sigma)
+ 1 yr apart: +/- 0.297 mm/yr
+ 2 yr apart: +/- 0.149 mm/yr
+ 5 yr apart: +/- 0.059 mm/yr
+10 yr apart: +/- 0.030 mm/yr
+0.05 mm/yr needs 5.9 years
